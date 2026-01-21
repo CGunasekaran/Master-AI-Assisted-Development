@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Master AI-Assisted Development
 
-## Getting Started
+A Next.js (App Router) guide site for learning and applying AI-assisted development practices across prompt engineering, GitHub Copilot workflows, agent skills, coding standards, and tool comparisons.
 
-First, run the development server:
+### What’s Included
+
+- Guide pages for:
+	- Copilot best practices
+	- Prompt engineering
+	- Agent skills
+	- Multi-tool comparison
+	- Coding standards
+	- Resources
+- A token-based theme (CSS variables + Tailwind semantic tokens) for consistent light/dark styling
+- A sticky header + footer layout
+
+## Tech Stack
+
+- Next.js 14 (App Router)
+- React 18 + TypeScript
+- Tailwind CSS
+- Lucide icons
+
+## Local Development
+
+### Prerequisites
+
+- Node.js 18+
+- npm
+
+### Install
+
+```bash
+npm install
+```
+
+### Run
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+### Lint / Type-check / Format
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run lint
+npm run type-check
+npm run format
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Routes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `/` — Home
+- `/copilot-best-practices`
+- `/prompt-engineering`
+- `/agent-skills`
+- `/multi-tool-comparison`
+- `/coding-standards`
+- `/agents`
+- `/resources`
 
-## Deploy on Vercel
+## Theming Notes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Theme variables live in `app/globals.css`.
+- Tailwind uses semantic tokens (e.g. `bg-background`, `text-foreground`, `bg-card`, `text-muted-foreground`).
+- Light/dark mode is applied via a `dark` class on `<html>`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contributing
+
+- To submit a resource, use the “Submit a Resource” call-to-action on the Resources page (it opens a prefilled email draft).
